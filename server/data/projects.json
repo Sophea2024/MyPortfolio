@@ -1,7 +1,7 @@
 [
     {
         "id": 1,
-        "title": "Open Data Dashboard",
+        "title": "Open Data Dashboard mit Python und Streamlit",
         "links": "https://open-data-dashboard.streamlit.app/"
     },
     {
