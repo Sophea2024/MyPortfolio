@@ -1,8 +1,8 @@
 [
     {
         "id": 1,
-        "title": "Course-App mit Django",
-        "links": "https://course-app-p4rq.onrender.com"
+        "title": "Open Data Dashboard",
+        "links": "https://open-data-dashboard.streamlit.app/"
     },
     {
         "id": 2,
