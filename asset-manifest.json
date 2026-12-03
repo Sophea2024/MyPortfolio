@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/MyPortfolio/static/css/main.ee11a34c.css",
-    "main.js": "/MyPortfolio/static/js/main.695e463a.js",
+    "main.js": "/MyPortfolio/static/js/main.27dadccd.js",
     "static/media/Berg_2.png": "/MyPortfolio/static/media/Berg_2.3d59d8fb1a8dd2ac30ba.png",
     "static/media/Blumen_2.png": "/MyPortfolio/static/media/Blumen_2.e79f50b990b061eb066f.png",
     "static/media/plätzchen.png": "/MyPortfolio/static/media/plätzchen.5332a227dbf43b6177b1.png",
@@ -41,10 +41,10 @@
     "static/media/hd.png": "/MyPortfolio/static/media/hd.8744c4d6b0e894ca6b2c.png",
     "index.html": "/MyPortfolio/index.html",
     "main.ee11a34c.css.map": "/MyPortfolio/static/css/main.ee11a34c.css.map",
-    "main.695e463a.js.map": "/MyPortfolio/static/js/main.695e463a.js.map"
+    "main.27dadccd.js.map": "/MyPortfolio/static/js/main.27dadccd.js.map"
   },
   "entrypoints": [
     "static/css/main.ee11a34c.css",
-    "static/js/main.695e463a.js"
+    "static/js/main.27dadccd.js"
   ]
 }
