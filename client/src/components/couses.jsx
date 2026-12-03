@@ -27,7 +27,7 @@ const Courses = () => {
       </Row>
 
       {/* Table Body */}
-<Row className="border-bottom border-right border-left p-3 text-center">
+      <Row className="border-bottom border-right border-left p-3 text-center">
         <Col md={3}>
           <div>Integration durch Qualifizirung</div>
         </Col>
@@ -35,7 +35,7 @@ const Courses = () => {
           <div>FRESKO e.v. Wiesbaden</div>
         </Col>
         <Col md={3}>
-          <div>01.2026 - jetzt</div>
+          <div>01.2026 - 06.2026</div>
         </Col>
         <Col md={3}>
           <div>
