@@ -1,44 +1,48 @@
 [
-    {
-        "id": 1,
-        "title": "Open Data Dashboard mit Python und Streamlit",
-        "links": "https://open-data-dashboard.streamlit.app/"
-    },
-    {
-        "id": 2,
-        "title": "Oster2025",
-        "links": "https://sophea2024.github.io/oster2025"
-    },
-    
-    {
-        "id": 3,
-        "title": "Kuchen-Online",
-        "links": "https://sophea2024.github.io/kuchen-online"
-    },
-    {
-        "id": 4,
-        "title": "Adventkalender-2024",
-        "links": "https://sophea2024.github.io/Adventkalender-2024"
-    },
-    {
-        "id": 5,
-        "title": "Mein-Todo-List",
-        "links": "https://sophea2024.github.io/Mein-Todo-List"
-    },
-    {
-        "id": 6,
-        "title": "Buechersammlung",
-        "links": "https://github.com/Sophea2024/buechersammlung"
-    },
-    {
-        "id": 7,
-        "title": "Calculater-Project",
-        "links": "https://github.com/Sophea2024/Calculater-Project"
-    },
-    {
-        "id": 8,
-        "title": "User-Management",
-        "links": "https://github.com/Sophea2024/User-Management"
-    }
-    
+  {
+    "id": 1,
+    "title": "TimeReport-Desktop",
+    "links": "https://github.com/Sophea2024/TimeReport-Desktop"
+  },
+  {
+    "id": 2,
+    "title": "Open Data Dashboard mit Python und Streamlit",
+    "links": "https://open-data-dashboard.streamlit.app/"
+  },
+  {
+    "id": 3,
+    "title": "Oster2025",
+    "links": "https://sophea2024.github.io/oster2025"
+  },
+
+  {
+    "id": 4,
+    "title": "Kuchen-Online",
+    "links": "https://sophea2024.github.io/kuchen-online"
+  },
+  {
+    "id": 5,
+    "title": "Adventkalender-2024",
+    "links": "https://sophea2024.github.io/Adventkalender-2024"
+  },
+  {
+    "id": 6,
+    "title": "Mein-Todo-List",
+    "links": "https://sophea2024.github.io/Mein-Todo-List"
+  },
+  {
+    "id": 7,
+    "title": "Buechersammlung",
+    "links": "https://github.com/Sophea2024/buechersammlung"
+  },
+  {
+    "id": 8,
+    "title": "Calculater-Project",
+    "links": "https://github.com/Sophea2024/Calculater-Project"
+  },
+  {
+    "id": 9,
+    "title": "User-Management",
+    "links": "https://github.com/Sophea2024/User-Management"
+  }
 ]
